@@ -1,0 +1,19 @@
+[
+  {
+    "name": "Anuj mishra",
+    "age": 23,
+    "Phone": 9685472432,
+    "email": "anujmishragora@gmail.com",
+    "pin": 8596,
+    "accountNo": "4Pl6&0",
+    "balance": 5000,
+    "transactions": [
+      {
+        "time": "05 Dec 2026, 01:34",
+        "type": "Deposit",
+        "amount": 5000,
+        "balance_after": 5000
+      }
+    ]
+  }
+]
